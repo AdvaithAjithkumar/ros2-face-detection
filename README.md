@@ -193,6 +193,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - GitHub: [@AdvaithAjithkumar](https://github.com/AdvaithAjithkumar)
 
+**Aayush**
+- Github: [@Aaaaaaaayush](https://github.com/Aaaaaaaayush)
+
+**Amarpreet**
+- Github: [@amarpreetc-hue](https://github.com/amarpreetc-hue)
+
 ## 🙏 Acknowledgments
 
 - ROS2 Community
